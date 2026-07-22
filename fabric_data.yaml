@@ -1,0 +1,19 @@
+# YOLOv8 dataset config for fabric defect detection
+# Expected folder layout:
+#   data/
+#     images/train/*.jpg
+#     images/val/*.jpg
+#     labels/train/*.txt   (YOLO format: class x_center y_center width height, normalized 0-1)
+#     labels/val/*.txt
+
+path: .                 # dataset root, relative to this file
+train: images/train
+val: images/val
+
+# 5 defect categories — rename to match your labeling scheme
+names:
+  0: hole
+  1: stain
+  2: scratch
+  3: thread_defect
+  4: seam_defect
